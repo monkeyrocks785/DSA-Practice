@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0347-top-k-frequent-elements) |
+| [0396-rotate-function](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0396-rotate-function) |
 | [0560-subarray-sum-equals-k](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0746-min-cost-climbing-stairs](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/monkeyrocks785/DSA-Practice/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0213-house-robber-ii) |
+| [0396-rotate-function](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0396-rotate-function) |
 | [0509-fibonacci-number](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0070-climbing-stairs) |
+| [0396-rotate-function](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0396-rotate-function) |
 | [0509-fibonacci-number](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
