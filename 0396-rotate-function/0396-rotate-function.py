@@ -10,7 +10,7 @@ class Solution:
         res = F
 
         for i in range(1, n):
-            F += asum - n * nums[n-i]
+            F += asum - n * nums[-i]
             res = max(F, res)
 
         return res
