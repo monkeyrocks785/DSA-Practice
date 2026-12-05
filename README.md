@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0213-house-robber-ii) |
 | [0396-rotate-function](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0396-rotate-function) |
+| [0397-integer-replacement](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0070-climbing-stairs) |
+| [0397-integer-replacement](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0011-container-with-most-water) |
+| [0397-integer-replacement](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0397-integer-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -208,4 +211,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0005-longest-palindromic-substring) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
