@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0075-sort-colors) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0344-reverse-string) |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0118-pascals-triangle) |
@@ -111,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0225-implement-stack-using-queues) |
 ## Linked List
 |  |
@@ -215,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0397-integer-replacement) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/monkeyrocks785/DSA-Practice/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
